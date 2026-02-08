@@ -18,7 +18,7 @@ const Navbar: React.FC = () => {
       <div className="glass-panel rounded-full px-6 py-3 flex items-center justify-between w-full max-w-4xl shadow-2xl shadow-primary/5">
         <Link to="/" className="flex items-center gap-2 group">
           <span className="material-symbols-outlined text-primary group-hover:text-white transition-colors">terminal</span>
-          <span className="font-bold tracking-tight text-lg text-white">DEV.FS</span>
+          <span className="font-bold tracking-tight text-lg text-white">Joker</span>
         </Link>
         
         <div className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-400">

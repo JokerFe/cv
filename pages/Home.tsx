@@ -15,8 +15,7 @@ const Home: React.FC = () => {
                 Available for Hire
               </span>
               <h1 className="text-5xl md:text-7xl font-bold leading-tight">
-                Alex <br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-white to-accent text-glow">Riverside</span>
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-white to-accent text-glow">Joker</span>
               </h1>
               <p className="text-gray-400 text-lg max-w-md leading-relaxed">
                 Crafting high-performance digital experiences with a focus on immersive aesthetics and fluid interactions.
@@ -38,9 +37,9 @@ const Home: React.FC = () => {
           <div className="relative group">
             <div className="absolute -inset-1 bg-gradient-to-r from-primary to-accent rounded-full blur opacity-30 group-hover:opacity-60 transition duration-1000"></div>
             <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border-2 border-white/10 group-hover:border-primary/50 transition-colors">
-              <img 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVnyjy7R0-UFHoFJHbQaB6xGtYiQ5lMndsvRZ56-CTAEPcE6L8OQ5PXYO55IjEiCmGZSyKDfFOpb-Zv529pkxShKJUmMUS-4Wq9ApIJYo8VIZXUmFhK25VOR5T-97neglKkY693S3Wpz4EaCv4iBAcG2rpbMQmDrKFirlQ1IyuN7y2trlLnhrxPDaNK9I4nNxvvscjDZvMpKxV9NNhQcp8ABNLhNz7U9xdz-M7GuPbORZQK0H0Be6rU6GezIJCM6AKT33ZfTSqqAm6" 
-                alt="Profile" 
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Wang_Leehom_2017.jpg/440px-Wang_Leehom_2017.jpg"
+                alt="Profile"
                 className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
               />
             </div>
