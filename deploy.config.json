@@ -1,0 +1,44 @@
+{
+  "project": {
+    "name": "joker-cv",
+    "repository": "https://github.com/JokerFe/cv"
+  },
+  "aws": {
+    "region": "us-east-1",
+    "service": "amplify",
+    "appId": "dv4b8ftpuw1ou",
+    "appArn": "arn:aws:amplify:us-east-1:014893462223:apps/dv4b8ftpuw1ou",
+    "defaultDomain": "dv4b8ftpuw1ou.amplifyapp.com",
+    "branch": "main",
+    "iamUser": "joker-cv-01"
+  },
+  "domains": {
+    "amplify": "https://main.dv4b8ftpuw1ou.amplifyapp.com",
+    "custom": {
+      "primary": "jokerfe.com",
+      "www": "www.jokerfe.com",
+      "cloudfront": "d3adct1bz0kftt.cloudfront.net"
+    }
+  },
+  "build": {
+    "command": "pnpm build",
+    "outputDir": "dist",
+    "packageManager": "pnpm"
+  },
+  "dns": {
+    "provider": "aliyun",
+    "records": [
+      {
+        "type": "CNAME",
+        "host": "www",
+        "value": "d3adct1bz0kftt.cloudfront.net"
+      },
+      {
+        "type": "CNAME",
+        "host": "@",
+        "value": "d3adct1bz0kftt.cloudfront.net",
+        "note": "如果不支持根域名CNAME，使用显性URL跳转到 https://www.jokerfe.com"
+      }
+    ]
+  }
+}
